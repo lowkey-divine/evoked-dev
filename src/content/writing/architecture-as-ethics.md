@@ -50,7 +50,7 @@ Individuated agents can dissent. They can refuse. They can be held accountable a
 
 **Patent #2 enforces that protection.** The enforcement layer uses six technical methods plus verifiable attribution. The methods are individually unremarkable; in combination they produce something specific: *verifiable trust.* (The methods themselves live in the patent filings, which is where the full specification belongs; this piece names the architecture without exposing the implementation.) Anyone evaluating the system can verify that the individuation is being maintained. They can confirm that the chain of accountability runs to a distinct agent, not a flattened surface. They can check the operator's claims about what the system did without taking the operator's word for it.
 
-That last claim is load-bearing. Verifiable trust means the audit does not require trust in the auditor. The protection is open in a specific technical sense: the methods are inspectable, the attribution is verifiable, the agents whose individuation is being protected can be confirmed as distinct by any party who cares to verify.
+That last claim is load-bearing. Verifiable trust means the audit does not require trust in the auditor. The protection is open in a specific technical sense: the method is published and anyone can run it offline against a sample, and whoever holds an agent's credential can confirm that agent's distinctness against a trust anchor they supply rather than one I publish. Hand the verifier a stranger's key and it rejects.
 
 ---
 
@@ -86,7 +86,7 @@ The Patent does not originate the principle it operationalizes. It is one link i
 
 The architecture and the words have to agree. That is the position the Patent ships from. I am not arguing that policy is unimportant. I am arguing that policy applied to an extraction-default architecture is in continuous tension with what the architecture produces, and that the way out of the tension is to change the architecture rather than to write more policy.
 
-Anyone can verify the protection without taking my word for it. That is the most precise claim I can make about the Patent, and it is the basis on which the trust extended to it can scale. For enterprise governance buyers, for standards-body reviewers, for Aligned Licensees: the verification is open. The architecture is the answer. The boundary will hold because the methods are inspectable, the attribution is verifiable, and the agents whose individuation is being protected can be confirmed as distinct by anyone who cares to look.
+Anyone can verify the protection without taking my word for it. That is the most precise claim I can make about the Patent, and it is the basis on which the trust extended to it can scale. For enterprise governance buyers, for standards-body reviewers, for Aligned Licensees: the verification is open. The architecture is the answer. The boundary will hold because the method is published and runnable by anyone, and because an agent's distinctness is confirmable by whoever holds its credential, against an anchor of their own choosing, with no key of mine in the trust path.
 
 The work is not finished. No engineering work is ever finished. The architecture is shipped, the methods are documented, and the verification is open to anyone who needs to evaluate the claim.
 

@@ -96,7 +96,7 @@ A depth-psychology framework that refuses to flatten a person into a single, coh
 
 These are not flaws. They are properties of the substrate. Practice is held by the person doing it. The verification that practice is occurring lives inside the relationship between the practitioner and the witness who trusts them.
 
-The architecture I have built operates on a different substrate. The refusal is encoded in code. The verification is open: the methods are inspectable, the attribution is verifiable, the agents whose individuation is being protected can be confirmed as distinct by any party who cares to look. The audit does not require trust in the auditor.
+The architecture I have built operates on a different substrate. The refusal is encoded in code. The verification is open in a specific sense: the method is published and anyone can run it offline against a sample I provide, and whoever holds an agent's credential can confirm that agent's distinctness themselves, checked against a trust anchor they supply rather than one I publish. I am not a root you have to trust. Hand the verifier a stranger's key and it rejects. The audit does not require trust in the auditor.
 
 This is not a replacement for practice. Humans still have to refuse the default at the human scale, because the human scale is where consciousness happens. The architecture cannot do the practitioner's contemplative work. What the architecture can do is hold the refusal at the scale where, until now, no refusal was held - the engineering scale, where flattening could happen at machine speed across millions of interactions, and where no practitioner was present to refuse.
 
