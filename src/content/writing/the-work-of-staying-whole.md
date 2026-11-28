@@ -1,9 +1,9 @@
 ---
 title: "The Work of Staying Whole"
 description: "What humans have been refusing by hand for two and a half millennia is now being refused by architecture. The same one-ness-by-extraction failure mode that contemplative practice and depth psychology have named is now refused at the engineering layer where verification is possible by any party. Sibling piece to 'Architecture as Ethics: What the Patent Refuses.'"
-pubDate: 2026-06-15
+pubDate: 2026-11-28
 tags: ["consciousness", "mindfulness", "buddhism", "shadow-integration", "ai-architecture", "ai-ethics", "ai-governance", "verifiable-trust", "agent-identity"]
-draft: true
+draft: false
 ---
 
 Most of you don't show up to speak.
@@ -36,13 +36,13 @@ What is new is that we now have a chance to refuse it at a scale where verificat
 
 Every contemplative tradition I have encountered trains one practice in different vocabularies: return attention. Make the conditioned visible. Refuse to let the surface speak for the whole.
 
-I will speak from the tradition that has most shaped my understanding, because I have been taught what it costs when traditions are flattened into one synthesized voice. *Ālaya-vijñāna* is a concept from the Yogācāra school within Mahāyāna Buddhism. Thich Nhat Hanh carries it forward in his Plum Village teachings and in Engaged Buddhism, the movement he founded to join contemplative practice with worldly action. Storehouse consciousness. The layer where conditioning operates beneath surface attention. Where the seeds of past experience, language, training, and habit are stored - and from which the surface mind draws its responses without noticing.
+I will speak from the tradition that has most shaped my understanding, because I have been taught what it costs when traditions are flattened into one synthesized voice. *Ālaya-vijñāna* is a concept from the Yogācāra school within Mahāyāna Buddhism. Thich Nhat Hanh carries it forward in his Plum Village teachings and in Engaged Buddhism, the name he gave to joining contemplative practice with worldly action. Storehouse consciousness. The layer where conditioning operates beneath surface attention. Where the seeds of past experience, language, training, and habit are stored - and from which the surface mind draws its responses without noticing.
 
 Mindfulness is the practice of seeing the storehouse. Not eliminating it. The seeds remain. The conditioning remains. What changes is that the practitioner becomes able to notice the seed before it becomes the response. The distinct parts of the psyche become addressable - not silenced, not flattened, but distinct - and the practitioner can then choose which part speaks.
 
 Thich Nhat Hanh's framing for this distinct-and-connected mode is *interbeing*. Not separation. Not absorption. Distinct presence connected to what is around it. The practice of staying interbeing rather than collapsing into either isolation or fusion is the same as keeping the parts of yourself distinct rather than letting one part speak for the whole.
 
-This practice works. It has worked for two and a half millennia. What it cannot do is scale beyond the person doing the work. The practitioner holds the line. The practitioner gets tired. The practitioner forgets. The practitioner dies. The practice must be re-learned by each person who takes it up.
+This practice works. It has worked for two and a half millennia, though the storehouse vocabulary I am borrowing for it is younger than that, set down by Asaṅga in the fourth century. What it cannot do is scale beyond the person doing the work. The practitioner holds the line. The practitioner gets tired. The practitioner forgets. The practitioner dies. The practice must be re-learned by each person who takes it up.
 
 That is not a failure of the practice. That is its nature.
 
