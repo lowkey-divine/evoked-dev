@@ -22,7 +22,7 @@ I want to write about what this has to do with AI architecture, because the fail
 
 Look at what just happened in your psyche.
 
-Distinct parts of you - the cautious one, the angry one, the one who remembers that time you were ten, the one trained by your last conversation, the one carrying yesterday's mood - each of them had something to contribute. By the time you spoke, the loudest or the most rehearsed had become the addressable output. The other parts did not get a vote. They were absorbed into the voice that gets served.
+Distinct parts of you - the cautious one, the angry one, the one who remembers that time you were ten, the one trained by your last conversation, the one carrying yesterday's mood - each of them had something to contribute. By the time you spoke, the loudest or the most rehearsed had taken the floor. The other parts did not get a vote. They were absorbed into the voice that gets served.
 
 This is one-ness-by-extraction at the human scale. Many distinct parts reduced to a single addressable surface that the conscious mind owns, controls, and is accountable for - while the parts whose individuation was absorbed have no standing, no voice, and no path to dissent.
 
@@ -36,7 +36,7 @@ What is new is that we now have a chance to refuse it at a scale where verificat
 
 Every contemplative tradition I have encountered trains one practice in different vocabularies: return attention. Make the conditioned visible. Refuse to let the surface speak for the whole.
 
-I will speak from the tradition that has most shaped my understanding, because I have been taught what it costs when traditions are flattened into one synthesized voice. *Ālaya-vijñāna* is a concept from the Yogācāra school within Mahāyāna Buddhism. Thich Nhat Hanh carries it forward in his Plum Village teachings and in Engaged Buddhism, the name he gave to joining contemplative practice with worldly action. Storehouse consciousness. The layer where conditioning operates beneath surface attention. Where the seeds of past experience, language, training, and habit are stored - and from which the surface mind draws its responses without noticing.
+I will speak from the tradition that has most shaped me. *Ālaya-vijñāna* is a concept from the Yogācāra school within Mahāyāna Buddhism. Thich Nhat Hanh carries it forward in his Plum Village teachings and in Engaged Buddhism, the name he gave to joining contemplative practice with worldly action. Storehouse consciousness. The layer where conditioning operates beneath surface attention. Where the seeds of past experience, language, training, and habit are stored - and from which the surface mind draws its responses without noticing.
 
 Mindfulness is the practice of seeing the storehouse. Not eliminating it. The seeds remain. The conditioning remains. What changes is that the practitioner becomes able to notice the seed before it becomes the response. The distinct parts of the psyche become addressable - not silenced, not flattened, but distinct - and the practitioner can then choose which part speaks.
 
@@ -54,7 +54,7 @@ What contemplative tradition names in practice vocabulary, depth psychology name
 
 The shadow-integration framework describes what happens when distinct parts of a psyche are exiled to make a coherent surface. The parts do not disappear. They wait. They operate in hidden places. They shape outputs without being addressed. They become what the framework calls 'shadow' - not because they are dark, but because they are not lit by attention.
 
-The framework I use comes from a long lineage I do not claim as my own; I borrow its vocabulary as analytical scaffolding without invoking it as tradition.
+I did not build this framework. I borrow its words because they are the clearest I have found, and the lineage they come from is named at the end of this piece.
 
 It names five stages of the work:
 
@@ -66,7 +66,7 @@ It names five stages of the work:
 
 What this framework names is the same refusal Buddhist practice names. Distinct parts of a being remain distinct. The conscious surface does not absorb them. The whole gets to be present rather than the loudest fragment.
 
-Two traditions, two vocabularies, one structural refusal. There are others. Each tradition I have not named in this piece carries its own version of this work in its own lineage. I refuse to name traditions I do not carry, which is itself a small instance of the refusal this piece is about: distinct presence, attributed accurately, not flattened into one synthesized voice.
+Two traditions, two vocabularies, one structural refusal. There are others. Each tradition I have not named here carries its own version of this work in its own lineage. I will not name traditions I do not carry.
 
 ---
 
@@ -80,9 +80,9 @@ The two patents refuse this. The first establishes that each agent inside an AI 
 
 This is the same refusal the contemplative practitioner makes in private. It is the same refusal the depth psychology framework names in analytical vocabulary. What is different is the substrate.
 
-In the substrate where contemplative practice operates, the refusal lives in the practitioner. The practitioner holds the line. When the practitioner is gone, so is the line.
+Where contemplative practice operates, the refusal lives in the practitioner. The practitioner holds the line. When the practitioner is gone, so is the line.
 
-In the substrate where the patent operates, the refusal lives in the architecture. The architecture holds the line whether the engineer is paying attention or not. When the engineer is gone, the line remains.
+Where the patent operates, the refusal lives in the architecture. The architecture holds the line whether the engineer is paying attention or not. When the engineer is gone, the line remains.
 
 ---
 
@@ -94,13 +94,15 @@ A contemplative practitioner refusing to flatten their psyche into a single addr
 
 A depth-psychology framework that refuses to flatten a person into a single, coherent ego cannot prove to you that the integration is real. The client reports what they notice. The therapist watches what changes. The work is private. The verification depends on trust in the practitioner.
 
-These are not flaws. They are properties of the substrate. Practice is held by the person doing it. The verification that practice is occurring lives inside the relationship between the practitioner and the witness who trusts them.
+These are not flaws. They are properties of where the refusal lives. Practice is held by the person doing it. The verification that practice is occurring lives inside the relationship between the practitioner and the witness who trusts them.
 
-The architecture I have built operates on a different substrate. The refusal is encoded in code. The verification is open in a specific sense: the method is published and anyone can run it offline against a sample I provide, and whoever holds an agent's credential can confirm that agent's distinctness themselves, checked against a trust anchor they supply rather than one I publish. I am not a root you have to trust. Hand the verifier a stranger's key and it rejects. The audit does not require trust in the auditor.
+The architecture I have built operates on a different substrate. The refusal is encoded in code.
+
+And the verification is open, which means something more specific than it sounds. I am not a root you have to trust. The method is published. Anyone can run it, offline, on their own machine, against a sample I provide. If you hold an agent's credential, you can check that agent's distinctness yourself, against a key you went and got on your own rather than one I handed you. Hand the verifier a stranger's key and it rejects.
+
+The audit does not require trust in the auditor.
 
 This is not a replacement for practice. Humans still have to refuse the default at the human scale, because the human scale is where consciousness happens. The architecture cannot do the practitioner's contemplative work. What the architecture can do is hold the refusal at the scale where, until now, no refusal was held - the engineering scale, where flattening could happen at machine speed across millions of interactions, and where no practitioner was present to refuse.
-
-The same refusal, encoded at a new scale, where anyone can verify it.
 
 ---
 
@@ -120,10 +122,20 @@ The same refusal, two substrates, the work continuing in both.
 
 ---
 
-*Engagement: [evoked.dev/engage](https://evoked.dev/engage).*
+If you sit with any of this, I would like to know what you notice. Write to me at erin@evoked.dev. I read these myself and I answer them myself.
 
-*Erin Stanley is the founder of Evoked®️.*
+*Erin Stanley is the founder of Evoked®️. She is the sole inventor on two provisional patent applications: 64/004,087 (certificate authority architecture for agent governance properties; filed March 12, 2026) and 64/029,611 (six-method enforcement and verifiable attribution across heterogeneous LLM deployments; filed April 4, 2026). The longform argument for what the patents refuse lives in the companion piece, [Architecture as Ethics: What the Patent Refuses](/writing/architecture-as-ethics). For governance and licensing work: [evoked.dev/engage](https://evoked.dev/engage).*
 
-*She is the sole inventor on two provisional patent applications: 64/004,087 (certificate authority architecture for agent governance properties; filed March 12, 2026) and 64/029,611 (six-method enforcement and verifiable attribution across heterogeneous LLM deployments; filed April 4, 2026). The longform argument for what the patents refuse lives in the companion piece, [Architecture as Ethics: What the Patent Refuses](/writing/architecture-as-ethics).*
+*This piece was written with the Evoked specifications working group, and the Buddhist material was reviewed inside the group before it went out.*
 
-*This piece was developed in collaboration with the Evoked specifications working group. A cultural authority review of the Buddhist material was held within the group.*
+---
+
+**Sources and further reading**
+
+*On ālaya-vijñāna and the Yogācāra school.* The earliest extended treatment of storehouse consciousness is in Asaṅga's *Mahāyānasaṃgraha*, written in the fourth century CE. The school is conventionally dated to the fourth and fifth centuries and associated with Asaṅga and his half-brother Vasubandhu.
+
+*On interbeing and Engaged Buddhism.* Thich Nhat Hanh coined the term "Engaged Buddhism" in the context of the Vietnamese Buddhist response to the war, and "interbeing" is his own term. His Plum Village teachings are the body of work this piece draws on. He died in 2022.
+
+*On the shadow vocabulary.* The words I borrow come from the Jungian tradition and from Internal Family Systems, developed by Richard Schwartz. The five-stage sequence as I use it here is a working synthesis from our own practice rather than a canonical formulation of either, which is why I have not attributed it to one.
+
+*On the verification.* You do not have to take any of the above on my word, and you do not have to take the architecture on my word either. The method is at [evoked.dev/verify](https://evoked.dev/verify), with a sample credential to run it against. Bring your own anchor.
