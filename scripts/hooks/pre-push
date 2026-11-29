@@ -1,0 +1,66 @@
+#!/bin/bash
+# Pre-push hook: run local Astro build before allowing push to evoked-dev.
+#
+# Authored per Captains' Council 2026-06-03 Decision 5 (Archer + Iter).
+# Catches build errors before they hit Vercel and block deployment of
+# accumulated commits. Surfaces the prerender / dynamic-route / content
+# collection class of bugs that bit us 2026-06-03.
+#
+# Bypass (use sparingly, only when build state is intentionally broken
+# and the push is a recovery push from a different machine):
+#   git push --no-verify
+# Always pair with explanatory commit message when bypassing.
+
+set -e
+
+# Color helpers (best-effort; degrades gracefully if no TTY)
+if [ -t 2 ]; then
+  RED=$'\033[0;31m'
+  GREEN=$'\033[0;32m'
+  YELLOW=$'\033[0;33m'
+  RESET=$'\033[0m'
+else
+  RED=""
+  GREEN=""
+  YELLOW=""
+  RESET=""
+fi
+
+echo "${YELLOW}[pre-push] Running local Astro build before push...${RESET}" >&2
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+# Skip if no package.json or no astro dependency
+if [ ! -f package.json ]; then
+  echo "${YELLOW}[pre-push] No package.json; skipping build check.${RESET}" >&2
+  exit 0
+fi
+
+if ! grep -q '"astro"' package.json; then
+  echo "${YELLOW}[pre-push] No astro dependency; skipping build check.${RESET}" >&2
+  exit 0
+fi
+
+# Run the build. Capture output for tight summary on failure.
+BUILD_LOG="$(mktemp -t prepush-build.XXXXXX)"
+trap 'rm -f "$BUILD_LOG"' EXIT
+
+if npm run build > "$BUILD_LOG" 2>&1; then
+  echo "${GREEN}[pre-push] Build passed. Proceeding with push.${RESET}" >&2
+  exit 0
+else
+  echo "" >&2
+  echo "${RED}[pre-push] BUILD FAILED. Push blocked.${RESET}" >&2
+  echo "" >&2
+  echo "Last 30 lines of build output:" >&2
+  echo "------------------------------" >&2
+  tail -30 "$BUILD_LOG" >&2
+  echo "" >&2
+  echo "Full log saved at: $BUILD_LOG" >&2
+  echo "" >&2
+  echo "Fix the build, then push again." >&2
+  echo "To bypass (use sparingly): git push --no-verify" >&2
+  trap - EXIT
+  exit 1
+fi

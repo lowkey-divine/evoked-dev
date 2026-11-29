@@ -1,0 +1,75 @@
+#!/usr/bin/env bash
+# Voice-tells pre-commit hook (self-contained, portable).
+# Blocks commits with hard-fail voice-tells on distributed-content markdown.
+#
+# Policy: evoked-dev/CLAUDE.md (Writing Rules)
+# Bypass (not recommended): git commit --no-verify
+
+set -u
+
+STAGED=$(git diff --cached --name-only --diff-filter=ACM 2>/dev/null | grep -E '\.md$' || true)
+[[ -z "$STAGED" ]] && exit 0
+
+FAIL=0
+while IFS= read -r file; do
+    [[ -z "$file" ]] && continue
+    if [[ ! "$file" =~ ^src/content/(writing|products)/ ]]; then
+        continue
+    fi
+    [[ "$file" =~ ^src/content/writing/archive/ ]] && continue
+    [[ ! -f "$file" ]] && continue
+
+    em=$(grep -c "—" "$file" 2>/dev/null); em=${em:-0}
+    en=$(grep -c "–" "$file" 2>/dev/null); en=${en:-0}
+    syc=$(grep -cE "([Ii]t's worth noting|[Ii]t's important to (note|remember|understand)|[Nn]eedless to say|[Oo]f course)" "$file" 2>/dev/null); syc=${syc:-0}
+    total=$((em + en + syc))
+
+    if [[ $total -gt 0 ]]; then
+        if [[ $FAIL -eq 0 ]]; then
+            echo ""
+            echo "COMMIT BLOCKED - voice-tells audit hard fails detected."
+            echo ""
+            FAIL=1
+        fi
+        echo "  $file ($total hard fail$([ $total -ne 1 ] && echo s))"
+        [[ $em -gt 0 ]]  && echo "    em dashes: $em  (replace with hyphen-space-hyphen)"
+        [[ $en -gt 0 ]]  && echo "    en dashes: $en  (replace with hyphen-space-hyphen)"
+        [[ $syc -gt 0 ]] && echo "    sycophancy markers: $syc  (remove)"
+        grep -n "—\|–" "$file" 2>/dev/null | head -3 | sed "s/^/      /"
+    fi
+done <<< "$STAGED"
+
+if [[ $FAIL -eq 1 ]]; then
+    echo ""
+    echo "Fix the hard fails above, restage, and commit again."
+    echo "Run full audit: ./scripts/voice-tells-audit.sh <file>"
+    echo "Bypass (not recommended): git commit --no-verify"
+    echo "Policy: evoked-dev/CLAUDE.md"
+    exit 1
+fi
+
+# --- Advisory: intent-vs-function check (non-blocking) ---
+# Flags possible motive-claims against named actors. A prompt to look, never a block.
+# Origin: 2026-09-16 corpus self-audit. Rule: charge the record, not the mind.
+if [[ -x scripts/intent-check.sh ]]; then
+    SHOWN=0
+    while IFS= read -r file; do
+        [[ -z "$file" ]] && continue
+        [[ ! "$file" =~ ^src/content/(writing|products)/ ]] && continue
+        [[ "$file" =~ ^src/content/writing/archive/ ]] && continue
+        [[ ! -f "$file" ]] && continue
+        out=$(bash scripts/intent-check.sh "$file" 2>/dev/null)
+        if echo "$out" | grep -q "^ADVISORY"; then
+            if [[ $SHOWN -eq 0 ]]; then
+                echo ""
+                echo "INTENT-CHECK (advisory, non-blocking) - possible motive-claims to review:"
+                echo "Ignore own-systems / sourced / hedged; reframe the rest to observable function."
+                SHOWN=1
+            fi
+            echo "$out" | grep -E "^\[REVIEW\]|^  [0-9]+:"
+        fi
+    done <<< "$STAGED"
+    [[ $SHOWN -eq 1 ]] && echo "" && echo "Full check: ./scripts/intent-check.sh <file>  (advisory only - commit proceeds)"
+fi
+
+exit 0
